@@ -1,0 +1,23 @@
+[
+    {
+        "expense_id": 4,
+        "amount": 100.0,
+        "category": "food",
+        "description": "i used this money for food expense",
+        "date": "03-07-2026"
+    },
+    {
+        "expense_id": 2,
+        "amount": 500.0,
+        "category": "Grocery",
+        "description": "This expense was used to actually buy groceries for my home",
+        "date": "03-07-2026"
+    },
+    {
+        "expense_id": 3,
+        "amount": 1000.0,
+        "category": "shopping",
+        "description": "Money used for clothes and shoes shopping",
+        "date": "03-07-2026"
+    }
+]
